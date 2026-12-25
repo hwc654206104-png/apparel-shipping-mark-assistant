@@ -1,0 +1,21 @@
+{
+  "notice": "Entirely fictional demonstration data; not for commercial shipments.",
+  "packing": "packing.xlsx",
+  "barcode": "barcodes.xlsx",
+  "colors": "colors.xlsx",
+  "batch": {
+    "consignee": "DEMO APPAREL LLC",
+    "address": "Demo Warehouse\n100 Example Road\nDemo City, USA",
+    "factory": "DEMO-FACTORY"
+  },
+  "expected": {
+    "cartons": 3,
+    "product_rows": [
+      1,
+      5,
+      6
+    ],
+    "pieces": 370,
+    "barcode_images": 24
+  }
+}
